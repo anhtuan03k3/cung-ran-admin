@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FC Cứng Rắn</title>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#F4B400">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>FC CỨNG RẮN</h1>
+
+    <div class="admin">
+        <h2>QUẢN LÝ NHẬP LIỆU</h2>
+        <input id="date" placeholder="Ngày thi đấu">
+        <input id="opponent" placeholder="Đội đối thủ">
+        <input id="location" placeholder="Địa điểm sân">
+        <input id="score" placeholder="Tỉ số (VD: 2-1)">
+        <button onclick="addMatch()">Thêm trận</button>
+    </div>
+
+    <div id="matchList"></div>
+</div>
+
+<script src="app.js"></script>
+
+<script>
+if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('service-worker.js');
+}
+</script>
+
+</body>
+</html>
